@@ -27,3 +27,8 @@
     for y in ['a', 'b']:
       print a, b
   ```
+### Motivation
+### The Basics
+### Executing Statements in Python
+### Using Functions in Python
+### Reusing Code with the Import Statement
