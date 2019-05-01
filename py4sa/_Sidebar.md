@@ -10,6 +10,6 @@
 09. [[Package Management]]
 10. [[Processes and Concurrency]]
 11. [[Building GUIs]]
-12. [[Data Parsistence]]
+12. [[Data Persistence]]
 13. [[Command Line]]
 14. [[Pragmatic Examples]]
