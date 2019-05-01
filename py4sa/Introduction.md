@@ -27,8 +27,25 @@
     for y in ['a', 'b']:
       print a, b
   ```
+- The Zen of Python by Tim
+  `import this`  
 ### Motivation
 ### The Basics
+- `print "I can program in Python"`
 ### Executing Statements in Python
+  ```python
+  import subprocess
+  subprocess.call(["ls","-l","/tmp/"])
+  ``` 
 ### Using Functions in Python
+  ```python
+  def pyfunc():
+    print "Hello function"
+  for i in range(5):
+    pyfunc()
+  ```
 ### Reusing Code with the Import Statement
+  ```python
+  import pysysinfo
+  from pysysinfo_func import disk_func
+  ```
